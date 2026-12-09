@@ -3,34 +3,240 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Blocs — Privacy Policy & Terms of Service</title>
-  <link rel="stylesheet" href="styles.css">
+  <title>Bloc by Bloc — Privacy Policy &amp; Terms of Service</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* chess tokens — dark mode */
+      --color-bg: #0E0E10;
+      --color-surface: #17171B;
+      --color-border: #27272C;
+      --color-divider: #222226;
+      --color-ink: #EDEFE9;
+      --color-muted: #9A9AA2;
+      --color-primary: #41A4D0;
+      --color-primary-soft: #223027;
+      --color-primary-tint: #1C2620;
+      --color-expense: #41A4D0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--color-bg);
+      color: var(--color-ink);
+      font-family: 'Outfit', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.6;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .content {
+      background: var(--color-surface);
+      max-width: 680px;
+      width: 100%;
+      padding: 48px;
+      border-radius: 20px;
+      border: 1px solid var(--color-border);
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--color-muted);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      margin-bottom: 32px;
+      transition: color 0.2s ease, transform 0.2s ease;
+    }
+
+    .back-link:hover {
+      color: var(--color-primary);
+      transform: translateX(-4px);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--color-ink);
+      margin-bottom: 8px;
+    }
+
+    .date {
+      color: var(--color-muted);
+      font-size: 0.95rem;
+      font-weight: 500;
+      margin-bottom: 24px;
+      display: block;
+    }
+
+    .intro {
+      font-size: 1.1rem;
+      color: var(--color-ink);
+      opacity: 0.9;
+      margin-bottom: 40px;
+      border-left: 3px solid var(--color-primary);
+      padding-left: 16px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin-top: 40px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid var(--color-divider);
+      padding-bottom: 8px;
+    }
+
+    ol {
+      list-style-position: outside;
+      margin-left: 20px;
+      margin-bottom: 32px;
+    }
+
+    li {
+      margin-bottom: 16px;
+      padding-left: 8px;
+    }
+
+    li strong {
+      color: var(--color-ink);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    p {
+      margin-bottom: 20px;
+    }
+
+    .contact-section {
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--color-divider);
+      color: var(--color-muted);
+      font-size: 0.95rem;
+    }
+
+    .contact-link {
+      color: var(--color-primary);
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px dashed var(--color-primary);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .contact-link:hover {
+      color: var(--color-expense);
+      border-bottom-color: var(--color-expense);
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 12px;
+      }
+      .content {
+        padding: 24px;
+        border-radius: 16px;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      h2 {
+        font-size: 1.3rem;
+        margin-top: 32px;
+      }
+    }
+  </style>
 </head>
 <body>
   <main class="content">
     <a href="index.html" class="back-link">← back to index</a>
 
-    <h1>Privacy Policy and Terms of Service for Blocs</h1>
-    <p>Date: January 17, 2026</p>
-    <p>Thank you for using Blocs ("the App"). This document outlines our commitment to your privacy and the terms you agree to when using the App.</p>
+    <h1>Privacy Policy & Terms of Service for Bloc by Bloc</h1>
+    <span class="date">Last Updated: December 9, 2026</span>
+
+    <p class="intro">Thank you for using Bloc by Bloc ("the App"), a study app that times your study sessions, keeps your notes and turns them into flashcards you review with spaced repetition. This document outlines our commitment to your privacy and the terms you agree to when using the App.</p>
 
     <h2>Privacy Policy</h2>
     <ol>
-        <li><strong>Your Data is Stored Locally.</strong> All data you create in the App are stored only on your device. We do not have access to your data, and it is never sent to our servers.</li>
-        <li><strong>We Collect No Personal Information.</strong> The App does not collect, transmit, or share any personal information, usage analytics, or crash reports. Your activity within the App is completely private.</li>
-        <li><strong>No Ads or Trackers.</strong> The App is free of advertisements and third-party trackers.</li>
+        <li>
+            <strong>Your Study Data Stays on Your Device.</strong>
+            Your targets, modules, study sessions, notes, images, flashcards, reviews and settings are stored only on your device. We do not have access to them, and they are never sent to our servers.
+        </li>
+        <li>
+            <strong>Study Groups (Optional).</strong>
+            If you start or join a study group, the App signs in anonymously with Firebase (a Google service) and shares the following with the other members of that group: the display name you choose, the avatar you make, whether you are studying right now and since when, your study total for today, and, only if you turn on "Show module name", the name of the module you are studying. This is stored in Firebase Realtime Database, which Google hosts for us. No email, phone number, contact list or location is collected, and nothing from your notes or cards is shared. If you never use study groups, the App sends nothing.
+        </li>
+        <li>
+            <strong>Leaving a Group Removes Your Data.</strong>
+            Leaving a group removes your entry from it, and deleting a group you created removes it for everyone. To have any remaining study-group data about you deleted, email us at the address below and we will remove it.
+        </li>
+        <li>
+            <strong>Sharing Is Your Choice.</strong>
+            When you share notes (for example to an AI chat app to make flashcards), the App creates a file and hands it to the app you pick in Android's share sheet. What happens to it then is governed by that app's own policies. The App never sends your notes anywhere by itself.
+        </li>
+        <li>
+            <strong>Backups.</strong>
+            "Back up to file" saves a file to a location you choose. It is not uploaded by the App.
+        </li>
+        <li>
+            <strong>No Ads, Analytics or Trackers.</strong>
+            The App shows no advertisements and includes no analytics, crash reporting or third-party trackers.
+        </li>
+        <li>
+            <strong>Children.</strong>
+            The App is not directed at children under 13 and does not knowingly collect personal information from them.
+        </li>
     </ol>
 
     <h2>Terms of Service</h2>
     <ol>
-        <li><strong>You Own Your Content.</strong> You retain full ownership of and responsibility for all content you create in the App.</li>
-        <li><strong>Back Up Your Data.</strong> Because your data is stored only on your device, we cannot help you recover it if you lose your device or uninstall the App. You are solely responsible for backing up your data.</li>
-        <li><strong>Disclaimer of Warranty.</strong> The App is provided "as is," without warranties of any kind. We do not guarantee that it will be error-free or meet all your needs.</li>
-        <li><strong>Limitation of Liability.</strong> In no event shall the developer be liable for any damages (including data loss) arising from the use of or inability to use the App.</li>
-        <li><strong>Changes to These Terms.</strong> We may update this policy. Continued use of the App after any changes constitutes your acceptance of the new terms.</li>
+        <li>
+            <strong>You Own Your Content.</strong>
+            You retain full ownership of and responsibility for everything you create in the App.
+        </li>
+        <li>
+            <strong>Be Kind in Study Groups.</strong>
+            Do not use a display name that is offensive, impersonates someone else or contains personal information you do not want others to see. Group creators can remove members.
+        </li>
+        <li>
+            <strong>Back Up Your Data.</strong>
+            Because your data is stored only on your device, we cannot recover it if you lose your device or uninstall the App. You are responsible for keeping backups.
+        </li>
+        <li>
+            <strong>Earlier Versions.</strong>
+            Version 2 of the App replaced the earlier Blocs notes app under the same Play Store listing. Notes made in that earlier app are not carried over into the new one.
+        </li>
+        <li>
+            <strong>Disclaimer of Warranty.</strong>
+            The App is provided "as is", without warranties of any kind. We do not guarantee that it will be error-free or meet all your needs.
+        </li>
+        <li>
+            <strong>Limitation of Liability.</strong>
+            In no event shall the developer be liable for any damages (including data loss) arising from the use of or inability to use the App.
+        </li>
+        <li>
+            <strong>Changes to These Terms.</strong>
+            We may update this policy. Continued use of the App after any changes constitutes your acceptance of the new terms.
+        </li>
     </ol>
 
-    <p>If you have any questions, please contact us at: contact@wrklabs.in</p>
+    <div class="contact-section">
+        <p>If you have any questions or feedback, please contact us at: <a href="mailto:contact@wrklabs.in" class="contact-link">contact@wrklabs.in</a></p>
+    </div>
   </main>
 
   <script>
