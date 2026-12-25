@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Autom — Privacy Policy & Terms of Service</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Literata:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      /* Autom tokens — paper */
+      --color-bg: #E9E9E4;
+      --color-surface: #E9E9E4;
+      --color-border: #1B1B19;
+      --color-divider: #1B1B19;
+      --color-ink: #1B1B19;
+      --color-muted: #5A5A55;
+      --color-primary: #1B1B19;
+      --color-expense: #5A5A55;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--color-bg);
+      color: var(--color-ink);
+      font-family: 'Literata', Georgia, serif;
+      line-height: 1.6;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+
+    .content {
+      background: var(--color-surface);
+      max-width: 680px;
+      width: 100%;
+      padding: 48px;
+      border-radius: 0;
+      border: 1px solid var(--color-border);
+    }
+
+    .back-link {
+      display: inline-flex;
+      align-items: center;
+      color: var(--color-muted);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 0.95rem;
+      margin-bottom: 32px;
+      
+    }
+
+    .back-link:hover {
+      color: var(--color-primary);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      font-weight: 700;
+      line-height: 1.25;
+      color: var(--color-ink);
+      margin-bottom: 8px;
+    }
+
+    .date {
+      color: var(--color-muted);
+      font-size: 0.95rem;
+      font-weight: 500;
+      margin-bottom: 24px;
+      display: block;
+    }
+
+    .intro {
+      font-size: 1.1rem;
+      color: var(--color-ink);
+      opacity: 0.9;
+      margin-bottom: 40px;
+      border-left: 3px solid var(--color-primary);
+      padding-left: 16px;
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      font-weight: 600;
+      color: var(--color-primary);
+      margin-top: 40px;
+      margin-bottom: 20px;
+      border-bottom: 2px solid var(--color-divider);
+      padding-bottom: 8px;
+    }
+
+    ol {
+      list-style-position: outside;
+      margin-left: 20px;
+      margin-bottom: 32px;
+    }
+
+    li {
+      margin-bottom: 16px;
+      padding-left: 8px;
+    }
+
+    li strong {
+      color: var(--color-ink);
+      font-weight: 600;
+      display: block;
+      margin-bottom: 4px;
+    }
+
+    p {
+      margin-bottom: 20px;
+    }
+
+    .contact-section {
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--color-divider);
+      color: var(--color-muted);
+      font-size: 0.95rem;
+    }
+
+    .contact-link {
+      color: var(--color-primary);
+      text-decoration: none;
+      font-weight: 600;
+      border-bottom: 1px dashed var(--color-primary);
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .contact-link:hover {
+      color: var(--color-expense);
+      border-bottom-color: var(--color-expense);
+    }
+
+    @media (max-width: 600px) {
+      body {
+        padding: 16px 12px;
+      }
+      .content {
+        padding: 24px;
+        border-radius: 0;
+      }
+      h1 {
+        font-size: 1.8rem;
+      }
+      h2 {
+        font-size: 1.3rem;
+        margin-top: 32px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="content">
+    <a href="index.html" class="back-link">← back to index</a>
+
+    <h1>Privacy Policy & Terms of Service for Autom</h1>
+    <span class="date">Last Updated: December 25, 2026</span>
+
+    <p class="intro">Thank you for using Autom ("the App"), an app that runs automations you set up on your phone. This document explains what the App does with your data and the terms you agree to when using it.</p>
+
+    <h2>Privacy Policy</h2>
+    <ol>
+        <li>
+            <strong>What Stays on Your Phone.</strong>
+            Your automations, their settings, your saved places and the log are stored only on your phone. We have no server for the App and receive nothing from it. The log shows what each automation did, so it can contain the messages, notifications, places or calendar events that an automation worked with. Log entries are deleted after about 14 days. The App is left out of Android's cloud backup.
+        </li>
+        <li>
+            <strong>What an Automation Can Send.</strong>
+            The App does what you tell it to. If you build an automation that sends a text message, answers a notification, or sends something to a web address, the content goes to the people or services you chose. A ready-made automation that fetches the weather contacts wttr.in, and only if you add it.
+        </li>
+        <li>
+            <strong>Gemini (Optional).</strong>
+            Gemini is a service of Google. The App uses it only if you enter your own API key. The key is stored encrypted on your phone and is sent only to Google. When you describe an automation, the App sends your description, the automation you are changing, and a list of what the App can do, including the names of your saved places but not where they are. If you ask why a run failed, it also sends the record of that run. If you switch on "Let automations use Gemini", automations send the text their Gemini steps work on, which can include messages other people wrote to you. This is off until you switch it on. On Gemini's free tier, Google may use this content to improve its products, and people may read it. Google's own terms and privacy policy apply.
+        </li>
+        <li>
+            <strong>Text Messages.</strong>
+            With your permission, the App receives incoming text messages so that automations can react to them, and sends text messages when an automation you set up says so. It does not read your older messages.
+        </li>
+        <li>
+            <strong>Notifications.</strong>
+            With notification access, the App sees the notifications of your apps, so that automations can react to them, answer them or dismiss them. Their content is used on your phone, and leaves it only as described above.
+        </li>
+        <li>
+            <strong>Location, Also in the Background.</strong>
+            If you save a place or use the Wi-Fi name, the App uses your location, also while it is closed or not in use, to notice when you arrive or leave. It uses Google Play services to find the location. We never receive it.
+        </li>
+        <li>
+            <strong>Accessibility.</strong>
+            The App offers an optional accessibility service. It is used only to notice which app is open and to press system buttons, such as Home, Back, Lock or Screenshot, when an automation you set up says so. It cannot read the content of your screen, and it collects nothing for us. The App is not an accessibility tool for people with disabilities.
+        </li>
+        <li>
+            <strong>Installed Apps.</strong>
+            The App reads the list of installed apps so that you can choose apps in your automations, and so that automations can react to apps being installed or removed. The list is not sent to us.
+        </li>
+        <li>
+            <strong>Calendar, Calls and Bluetooth.</strong>
+            With your permission, the App reads your calendar and adds events to it, sees whether a call is active (not who is calling), and sees which paired Bluetooth devices connect.
+        </li>
+        <li>
+            <strong>Shizuku (Optional).</strong>
+            If you install the separate Shizuku app and allow it, automations can change more settings, stop apps and run commands. Shizuku is made by other developers and has its own terms.
+        </li>
+        <li>
+            <strong>No Account, Ads or Trackers.</strong>
+            There is no sign-in. The App has no advertisements, no analytics and no crash reporting, and we do not sell data.
+        </li>
+        <li>
+            <strong>Deleting Your Data.</strong>
+            Delete an automation, a place or your Gemini key in the App at any time. Uninstalling the App or clearing its data deletes everything it stored, except files or calendar events that automations saved elsewhere. We hold nothing, so there is nothing for us to delete. For what Gemini received, see Google's settings.
+        </li>
+        <li>
+            <strong>Children.</strong>
+            The App is meant for adults and is not directed at children.
+        </li>
+    </ol>
+
+    <h2>Terms of Service</h2>
+    <ol>
+        <li>
+            <strong>Your Automations, Your Responsibility.</strong>
+            Automations act on your behalf, also while you are not looking. You are responsible for what they send, change or delete, and for any costs, such as text messages, mobile data or Gemini usage. Try them with a test run first.
+        </li>
+        <li>
+            <strong>Other People.</strong>
+            Do not use the App to send unwanted messages, to monitor someone without their knowledge, or to break the law or the rules of other services.
+        </li>
+        <li>
+            <strong>Not for Emergencies.</strong>
+            Android can delay or stop apps in the background. Do not rely on the App for anything where a missed or late action could cause harm, such as medical reminders or emergency calls.
+        </li>
+        <li>
+            <strong>Gemini Can Be Wrong.</strong>
+            Answers from Gemini can be mistaken. Check automations it suggests before you save them, and be careful with automations that act on its answers.
+        </li>
+        <li>
+            <strong>Disclaimer of Warranty.</strong>
+            The App is provided "as is," without warranties of any kind. We do not guarantee that it will be error-free or meet all your needs.
+        </li>
+        <li>
+            <strong>Limitation of Liability.</strong>
+            In no event shall the developer be liable for any damages (including missed or unwanted messages, missed alarms, costs, or data loss) arising from the use of or inability to use the App.
+        </li>
+        <li>
+            <strong>Changes to These Terms.</strong>
+            We may update this policy. Continued use of the App after any changes constitutes your acceptance of the new terms.
+        </li>
+    </ol>
+
+    <div class="contact-section">
+        <p>If you have any questions or feedback, please contact us at: <a href="mailto:contact@wrklabs.in" class="contact-link">contact@wrklabs.in</a></p>
+    </div>
+  </main>
+
+  <script>
+    // Keyboard navigation
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'b' || e.key === 'B') {
+        window.location.href = 'index.html';
+      }
+    });
+  </script>
+</body>
+</html>
